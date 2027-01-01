@@ -1,11 +1,14 @@
-import React from 'react'
+import Header from "../Components/Header";
+import Footer from "../Components/Footer";
 
 const Tips = () => {
   return (
-    <div>
+    <>
+      <Header />
       Tips
-    </div>
-  )
-}
+      <Footer />
+    </>
+  );
+};
 
-export default Tips
+export default Tips;
