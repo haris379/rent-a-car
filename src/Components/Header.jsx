@@ -33,18 +33,18 @@ const Header = () => {
                   <Link to="/aboutus">About us</Link>
                 </li>
                 <li>
-                  <a href="fleet.html">
+                  <Link to="/fleet">
                     Fleet <i className="icon-arrow-down-sign-to-navigate"></i>
-                  </a>
+                  </Link>
                   <ul className="sub-menu dropdown-menu">
                     <li>
                       <a href="fleet-second.html">Fleet page 2</a>
                     </li>
                     <li>
-                      <a href="fleet.html">
+                      <Link to="/fleet">
                         Cars{" "}
                         <i className="icon-arrow-down-sign-to-navigate"></i>
-                      </a>
+                      </Link>
                       <ul className="dropdown-menu">
                         <li>
                           <a href="#">
@@ -78,33 +78,33 @@ const Header = () => {
                           </ul>
                         </li>
                         <li>
-                          <a href="fleet.html">Luxury Sedans</a>
+                          <Link to="/fleet">Luxury Sedans</Link>
                         </li>
                         <li>
-                          <a href="fleet.html">Limousine</a>
+                          <Link to="/fleet">Limousine</Link>
                         </li>
                         <li>
-                          <a href="fleet.html">Sport Car</a>
+                          <Link to="/fleet">Sport Car</Link>
                         </li>
                         <li>
-                          <a href="fleet.html">SUV</a>
+                          <Link to="/fleet">SUV</Link>
                         </li>
                       </ul>
                     </li>
                     <li>
-                      <a href="fleet.html">Mini bus</a>
+                      <Link to="/fleet">Mini bus</Link>
                     </li>
                     <li>
-                      <a href="fleet.html">Motobikes</a>
+                      <Link to="/fleet">Motobikes</Link>
                     </li>
                     <li>
-                      <a href="fleet.html">Yachts</a>
+                      <Link to="/fleet">Yachts</Link>
                     </li>
                     <li>
-                      <a href="fleet.html">Airplane</a>
+                      <Link to="/fleet">Airplane</Link>
                     </li>
                     <li>
-                      <a href="fleet.html">Helicopter</a>
+                      <Link to="/fleet">Helicopter</Link>
                     </li>
                   </ul>
                 </li>
@@ -277,18 +277,18 @@ const Header = () => {
                   </Link>
                 </li>
                 <li>
-                  <a href="fleet.html" data-hover="Fleet">
+                  <Link to="/fleet" data-hover="Fleet">
                     Fleet <i className="icon-arrow-down-sign-to-navigate"></i>
-                  </a>
+                  </Link>
                   <ul className="sub-menu dropdown-menu">
                     <li>
                       <a href="fleet-second.html">Fleet page 2</a>
                     </li>
                     <li>
-                      <a href="fleet.html">
+                      <Link to="/fleet">
                         Cars{" "}
                         <i className="icon-arrow-down-sign-to-navigate"></i>
-                      </a>
+                      </Link>
                       <ul className="dropdown-menu">
                         <li>
                           <a href="#">
@@ -322,33 +322,33 @@ const Header = () => {
                           </ul>
                         </li>
                         <li>
-                          <a href="fleet.html">Luxury Sedans</a>
+                          <Link to="/fleet">Luxury Sedans</Link>
                         </li>
                         <li>
-                          <a href="fleet.html">Limousine</a>
+                          <Link to="/fleet">Limousine</Link>
                         </li>
                         <li>
-                          <a href="fleet.html">Sport Car</a>
+                          <Link to="/fleet">Sport Car</Link>
                         </li>
                         <li>
-                          <a href="fleet.html">SUV</a>
+                          <Link to="/fleet">SUV</Link>
                         </li>
                       </ul>
                     </li>
                     <li>
-                      <a href="fleet.html">Mini bus</a>
+                      <Link to="/fleet">Mini bus</Link>
                     </li>
                     <li>
-                      <a href="fleet.html">Motobikes</a>
+                      <Link to="/fleet">Motobikes</Link>
                     </li>
                     <li>
-                      <a href="fleet.html">Yachts</a>
+                      <Link to="/fleet">Yachts</Link>
                     </li>
                     <li>
-                      <a href="fleet.html">Airplane</a>
+                      <Link to="/fleet">Airplane</Link>
                     </li>
                     <li>
-                      <a href="fleet.html">Helicopter</a>
+                      <Link to="/fleet">Helicopter</Link>
                     </li>
                   </ul>
                 </li>
