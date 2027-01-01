@@ -6,6 +6,7 @@ import Ourdrivers from "./Pages/Ourdrivers";
 import Rates from "./Pages/Rates";
 import Services from "./Pages/Services";
 import Notfound from "./Pages/Notfound";
+import Fleet from "./Pages/Fleet";
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
           <Route path="/drivers" element={<Ourdrivers />} />
           <Route path="/rates" element={<Rates />} />
           <Route path="/services" element={<Services />} />
+          <Route path="/fleet" element={<Fleet />} />
           <Route path="*" element={<Notfound />} />
         </Routes>
       </BrowserRouter>
