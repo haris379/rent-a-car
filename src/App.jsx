@@ -1,0 +1,27 @@
+import ReactDOM from "react-dom/client";
+import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import Home from "./Pages/Home";
+import Aboutus from "./Pages/Aboutus";
+import Ourdrivers from "./Pages/Ourdrivers";
+import Rates from "./Pages/Rates";
+import Services from "./Pages/Services";
+import Notfound from "./Pages/Notfound";
+
+function App() {
+  return (
+    <>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/aboutus" element={<Aboutus />} />
+          <Route path="/drivers" element={<Ourdrivers />} />
+          <Route path="/rates" element={<Rates />} />
+          <Route path="/services" element={<Services />} />
+          <Route path="*" element={<Notfound />} />
+        </Routes>
+      </BrowserRouter>
+    </>
+  );
+}
+
+export default App;
