@@ -144,7 +144,7 @@ const Header = () => {
                   <Link to="/drivers">Our drivers</Link>
                 </li>
                 <li>
-                  <a href="tipstesti.html">Tips</a>
+                  <Link to="/tips">Tips</Link>
                 </li>
                 <li>
                   <a href="blog.html">
@@ -392,9 +392,9 @@ const Header = () => {
                   </Link>
                 </li>
                 <li>
-                  <a href="tipstesti.html" data-hover="Testimonials">
+                  <Link to="/tips" data-hover="Testimonials">
                     Tips
-                  </a>
+                  </Link>
                 </li>
                 <li>
                   <a href="blog.html" data-hover="Blog">
