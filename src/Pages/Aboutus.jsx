@@ -217,9 +217,9 @@ const Aboutus = () => {
                   Drive away with more money in your pockets and more time on
                   your itinerary.
                 </span>
-                <a href="fleet.html" className="btn">
+                <Link to="/fleet" className="btn">
                   BOOK NOW
-                </a>
+                </Link>
                 <a href="contacts.html" className="btn invert">
                   EMAIL US
                 </a>
