@@ -44,7 +44,7 @@ const Footer = () => {
                 <h5>Company</h5>
                 <ul className="footer-list">
                   <li>
-                    <a href="about.html">About us</a>
+                    <Link to="/aboutus">About us</Link>
                   </li>
                   <li>
                     <a href="blog-masonry.html">News</a>
