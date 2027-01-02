@@ -53,7 +53,7 @@ const Footer = () => {
                     <a href="#">Emergency Contacts</a>
                   </li>
                   <li>
-                    <a href="contacts.html">Contact</a>
+                    <Link to="/contacts">Contact</Link>
                   </li>
                 </ul>
               </div>
