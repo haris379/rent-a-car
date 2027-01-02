@@ -1,8 +1,10 @@
-import React from "react";
+import Footer from "../Components/Footer";
+import Header from "../Components/Header";
 
 const Blog = () => {
   return (
     <>
+      <Header />
       <main id="page-content">
         <div className="breadcrumbs">
           <div className="container">
@@ -704,6 +706,7 @@ const Blog = () => {
           </div>
         </div>
       </main>
+      <Footer />
     </>
   );
 };
