@@ -8,6 +8,7 @@ import Services from "./Pages/Services";
 import Notfound from "./Pages/Notfound";
 import Fleet from "./Pages/Fleet";
 import Tips from "./Pages/Tips";
+import Blog from "./Pages/Blog";
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
           <Route path="/services" element={<Services />} />
           <Route path="/fleet" element={<Fleet />} />
           <Route path="/tips" element={<Tips />} />
+          <Route path="/blog" element={<Blog />} />
           <Route path="*" element={<Notfound />} />
         </Routes>
       </BrowserRouter>
