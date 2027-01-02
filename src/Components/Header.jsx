@@ -147,12 +147,12 @@ const Header = () => {
                   <Link to="/tips">Tips</Link>
                 </li>
                 <li>
-                  <a href="blog.html">
+                  <Link to="blog">
                     Blog <i className="icon-arrow-down-sign-to-navigate"></i>
-                  </a>
+                  </Link>
                   <ul className="sub-menu dropdown-menu">
                     <li>
-                      <a href="blog.html">Blog list</a>
+                      <Link to="blog">Blog list</Link>
                     </li>
                     <li>
                       <a href="blog-masonry.html">Masonry layout</a>
@@ -397,12 +397,12 @@ const Header = () => {
                   </Link>
                 </li>
                 <li>
-                  <a href="blog.html" data-hover="Blog">
+                  <Link to="blog" data-hover="Blog">
                     Blog <i className="icon-arrow-down-sign-to-navigate"></i>
-                  </a>
+                  </Link>
                   <ul className="sub-menu dropdown-menu">
                     <li>
-                      <a href="blog.html">Blog list</a>
+                      <Link to="blog">Blog list</Link>
                     </li>
                     <li>
                       <a href="blog-masonry.html">Masonry layout</a>
