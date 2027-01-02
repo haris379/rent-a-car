@@ -166,7 +166,7 @@ const Header = () => {
                   </ul>
                 </li>
                 <li>
-                  <a href="contacts.html">Contacts</a>
+                  <Link to="/contacts">Contacts</Link>
                 </li>
               </ul>
             </div>
@@ -416,9 +416,9 @@ const Header = () => {
                   </ul>
                 </li>
                 <li>
-                  <a href="contacts.html" data-hover="Contacts">
+                  <Link to="/contacts" data-hover="Contacts">
                     Contacts
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>
