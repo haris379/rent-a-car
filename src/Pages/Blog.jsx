@@ -1,5 +1,6 @@
 import Footer from "../Components/Footer";
 import Header from "../Components/Header";
+import { Link } from "react-router-dom";
 
 const Blog = () => {
   return (
@@ -18,9 +19,9 @@ const Blog = () => {
                         Home
                       </a>{" "}
                       <span>/</span>{" "}
-                      <a href="blog.html" className="breadcrumbs__item-link">
+                      <Link to="/blog" className="breadcrumbs__item-link">
                         Blog Posts
-                      </a>
+                      </Link>
                     </div>
                   </div>
                 </div>
