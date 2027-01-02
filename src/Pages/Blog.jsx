@@ -34,9 +34,9 @@ const Blog = () => {
             <div className="col-xs-12 col-md-8 col-lg-9 post-list">
               <article className="post-list__item format-standart">
                 <figure className="thumbnail post-list__thumbnail">
-                  <a href="single-post.html">
+                  <Link to="/single-post">
                     <img src="assets/images/blog-post-img-1.jpg" alt="" />
-                  </a>
+                  </Link>
                 </figure>
                 <div className="post-list__item-content">
                   <header className="post-list__item-header">
@@ -65,9 +65,9 @@ const Blog = () => {
                     </p>
                   </div>
                   <footer className="post-list__item-footer">
-                    <a href="single-post.html" className="btn">
+                    <Link to="/single-post" className="btn">
                       READ POST
-                    </a>
+                    </Link>
                     <div className="social-list">
                       <ul className="social-list__icons">
                         <li>
@@ -136,9 +136,9 @@ const Blog = () => {
                     </p>
                   </div>
                   <footer className="post-list__item-footer">
-                    <a href="single-post.html" className="btn">
+                    <Link to="/single-post" className="btn">
                       READ POST
-                    </a>
+                    </Link>
                     <div className="social-list">
                       <ul className="social-list__icons">
                         <li>
@@ -224,9 +224,9 @@ const Blog = () => {
                     </blockquote>
                   </div>
                   <footer className="post-list__item-footer">
-                    <a href="single-post.html" className="btn">
+                    <Link to="/single-post" className="btn">
                       READ POST
-                    </a>
+                    </Link>
                     <div className="social-list">
                       <ul className="social-list__icons">
                         <li>
@@ -311,9 +311,9 @@ const Blog = () => {
                     </p>
                   </div>
                   <footer className="post-list__item-footer">
-                    <a href="single-post.html" className="btn">
+                    <Link to="/single-post" className="btn">
                       READ POST
-                    </a>
+                    </Link>
                     <div className="social-list">
                       <ul className="social-list__icons">
                         <li>
@@ -387,9 +387,9 @@ const Blog = () => {
                     </p>
                   </div>
                   <footer className="post-list__item-footer">
-                    <a href="single-post.html" className="btn">
+                    <Link to="/single-post" className="btn">
                       READ POST
-                    </a>
+                    </Link>
                     <div className="social-list">
                       <ul className="social-list__icons">
                         <li>
@@ -428,9 +428,9 @@ const Blog = () => {
               </article>
               <article className="post-list__item format-link">
                 <figure className="thumbnail post-list__thumbnail link-thumb">
-                  <a href="single-post.html">
+                  <Link to="/single-post">
                     <img src="assets/images/blog-post-img-5.jpg" alt="" />
-                  </a>
+                  </Link>
                   <a href="index-2.html" className="post-link">
                     http://www.rentalcarslink.com
                   </a>
@@ -462,9 +462,9 @@ const Blog = () => {
                     </p>
                   </div>
                   <footer className="post-list__item-footer">
-                    <a href="single-post.html" className="btn">
+                    <Link to="/single-post" className="btn">
                       READ POST
-                    </a>
+                    </Link>
                     <div className="social-list">
                       <ul className="social-list__icons">
                         <li>
@@ -668,9 +668,9 @@ const Blog = () => {
                 <h3>Featured Posts</h3>
                 <div className="post-block">
                   <figure className="thumbnail">
-                    <a href="single-post.html">
+                    <Link to="/single-post">
                       <img src="assets/images/post-thumb_small-1.jpg" alt="" />
-                    </a>
+                    </Link>
                   </figure>
                   <div className="post-block__content">
                     <div className="post-block_meta">
@@ -686,9 +686,9 @@ const Blog = () => {
                 </div>
                 <div className="post-block">
                   <figure className="thumbnail">
-                    <a href="single-post.html">
+                    <Link to="/single-post">
                       <img src="assets/images/post-thumb_small-2.jpg" alt="" />
-                    </a>
+                    </Link>
                   </figure>
                   <div className="post-block__content">
                     <div className="post-block_meta">
