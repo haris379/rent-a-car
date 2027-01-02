@@ -25,6 +25,7 @@ function App() {
           <Route path="/tips" element={<Tips />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/contacts" element={<Contacts />} />
+          <Route path="/aboutus/contacts" element={<Contacts />} />
           <Route path="*" element={<Notfound />} />
         </Routes>
       </BrowserRouter>
