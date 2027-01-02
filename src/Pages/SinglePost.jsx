@@ -1,11 +1,14 @@
-import React from 'react'
+import Footer from "../Components/Footer";
+import Header from "../Components/Header";
 
 const SinglePost = () => {
   return (
     <>
-      
-    </>
-  )
-}
+      <Header />
 
-export default SinglePost
+      <Footer />
+    </>
+  );
+};
+
+export default SinglePost;
