@@ -221,9 +221,9 @@ const Aboutus = () => {
                 <Link to="/fleet" className="btn">
                   BOOK NOW
                 </Link>
-                <a href="contacts.html" className="btn invert">
+                <Link to="contacts" className="btn invert">
                   EMAIL US
-                </a>
+                </Link>
               </article>
             </div>
           </div>
